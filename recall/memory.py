@@ -150,7 +150,7 @@ class MemoryRecord:
         }
 
     @classmethod
-    def from_dict(cls, data: dict) -> "MemoryRecord":
+    def from_dict(cls, data: dict) -> MemoryRecord:
         return cls(
             id=data["id"],
             user_id=data["user_id"],

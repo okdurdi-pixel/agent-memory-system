@@ -444,7 +444,7 @@ class RecallStore:
         Path(path).write_text(json.dumps(data, indent=2), encoding="utf-8")
 
     @classmethod
-    def load(cls, path: str | Path) -> "RecallStore":
+    def load(cls, path: str | Path) -> RecallStore:
         data = json.loads(Path(path).read_text(encoding="utf-8"))
         store = cls()
         for item in data.get("records", []):
